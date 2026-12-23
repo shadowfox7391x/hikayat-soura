@@ -293,3 +293,41 @@ h1{
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+/* ---------- episodes list ---------- */
+.episodes{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ep-card{
+  display:grid;
+  grid-template-columns:96px 1fr auto;
+  gap:14px;
+  align-items:center;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:14px;
+  text-decoration:none;
+  box-shadow:0 10px 24px rgba(14,26,44,.08);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.ep-card:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(14,26,44,.14)}
+.ep-thumb{
+  width:96px;height:150px;object-fit:cover;
+  border-radius:14px;background:#0b1728;display:block;
+}
+.ep-body{min-width:0}
+.ep-num{font-size:.85rem;font-weight:700;color:#8a7350}
+.ep-title{font-size:1.18rem;font-weight:700;margin:2px 0 4px;line-height:1.35;color:var(--ink)}
+.ep-card .meta{margin:0;font-size:.9rem}
+.ep-go{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:46px;padding:8px 18px;border-radius:999px;
+  background:linear-gradient(180deg,#f3cf8e,#d9a24c);color:#2a1d07;
+  font-weight:700;font-size:.95rem;
+}
+.chip--new{background:#fde9cf;color:#a2601a}
+.ep-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+@media (max-width:430px){
+  .ep-card{grid-template-columns:76px 1fr;row-gap:10px}
+  .ep-thumb{width:76px;height:118px}
+  .ep-go{grid-column:1 / -1;justify-self:stretch}
+}
