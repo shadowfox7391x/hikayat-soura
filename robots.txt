@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shadowfox7391x.github.io/hikayat-soura/sitemap.xml
