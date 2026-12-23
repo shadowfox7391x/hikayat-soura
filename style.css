@@ -344,3 +344,4 @@ h1{
 }
 .social-btn:hover{background:rgba(240,207,149,.12)}
 .social-btn[data-hidden]{display:none}
+.social[data-hidden]{display:none}
