@@ -345,3 +345,11 @@ h1{
 .social-btn:hover{background:rgba(240,207,149,.12)}
 .social-btn[data-hidden]{display:none}
 .social[data-hidden]{display:none}
+
+/* ---------- episode actions (YouTube button, published episodes only) ---------- */
+.ep-actions{margin:14px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.btn--yt{
+  background:linear-gradient(180deg,#f0cf95,#e0b877);color:#20180c;
+  border:0;box-shadow:0 10px 22px rgba(224,184,119,.22);
+}
+.btn--yt:hover{background:linear-gradient(180deg,#f6daa6,#e6c186)}
